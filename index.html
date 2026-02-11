@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CodeCamp 2025 - The ultimate programming bootcamp to master full-stack development.">
+    <title>CodeCamp 2025 | Master the Future</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Code<span>Camp</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#courses">Courses</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="enroll-btn">Enroll Now</button>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>CodeCamp 2025.</h1>
+            <h3>Learn to Code in 6 Months</h3>
+            <p>Welcome to <strong>CodeCamp 2025,</strong>  where ambition meets action. Learn to code, build real projects, and gain industry-ready skills in just 6 months. Whether you aspire to create innovative websites, intelligent AI solutions, or mobile apps that inspire millions, we’ll guide you every step of the way. Start your journey today and master the future of tech.</p>
+            <div class="hero-btns">
+                <button class="btn-primary">View Courses</button>
+                <button class="btn-secondary">Apply Now</button>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about">
+    <h2>About CodeCamp</h2>
+    <p>CodeCamp 2025 is an immersive, hands-on bootcamp designed to turn passionate learners into professional developers. With a curriculum focused on <strong>practical skills, real-world projects, and expert mentorship</strong>, you’ll gain the confidence to excel in the tech industry. From your first line of code to your final portfolio, we stay with you—because your success is our mission.</p>
+</section>
+
+
+    <section id="courses" class="courses">
+        <h2 class="section-title">Our Featured Courses</h2>
+        <div class="course-grid">
+            <div class="card">
+                <img src="img/web development.png" alt="Web Development">
+                <h3>Web Development</h3>
+                <p class="duration">⏱ 6 Months</p>
+                <p class="price">999 Taka</p>
+                <ul>
+                    <li>React, Node.js, MongoDB</li>
+                    <li>Portfolio Building</li>
+                </ul>
+                <button class="card-btn">Learn More</button>
+            </div>
+
+            <div class="card">
+                <img src="img/data science.png" alt="Data Science">
+                <h3>Data Science</h3>
+                <p class="duration">⏱ 6 Months</p>
+                <p class="price">1,700 Taka</p>
+                <ul>
+                    <li>Python, AI & ML</li>
+                    <li>Data Visualization</li>
+                </ul>
+                <button class="card-btn">Learn More</button>
+            </div>
+
+            <div class="card">
+                <img src="img/app development.png" alt="Mobile App Development">
+                <h3>Mobile App Dev</h3>
+                <p class="duration">⏱ 4 Months</p>
+                <p class="price">1250 Taka</p>
+                <ul>
+                    <li>iOS & Android (Flutter)</li>
+                    <li>UI/UX Design basics</li>
+                </ul>
+                <button class="card-btn">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Our Team</h2>
+        <form id="contactForm" class="contact-form">
+            <input type="text" id="name" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <textarea id="message" placeholder="Tell us about your goals..." required></textarea>
+            <button type="submit" id="submitBtn">Send Message</button>
+        </form>
+        <div id="formFeedback" class="hidden"></div>
+
+<p>Have questions or ideas you’re ready to turn into reality? Reach out to our team! Share your goals, and we’ll guide you toward the right path. Your journey into tech starts with one message...send it today, and let’s build the future together.</p>
+</section>
+    <footer class="footer">
+        <p>&copy; 2025 CodeCamp. All rights reserved.</p>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const btn = document.getElementById('submitBtn');
+            btn.innerText = "Sending...";
+            setTimeout(() => {
+                alert(`Thank you, ${name}! We will contact you soon.`);
+                btn.innerText = "Send Message";
+                this.reset();
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
